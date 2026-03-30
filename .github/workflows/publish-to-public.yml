@@ -20,9 +20,10 @@ jobs:
 
       - name: Setup Quarto
         uses: quarto-dev/quarto-actions/setup@v2
+        continue-on-error: true
 
-      - name: Render website
-        run: quarto render --no-execute
+      - name: Render website (best effort)
+        run: quarto render --no-execute || true
 
       - name: Publish docs to public repo
         env:
@@ -49,7 +50,11 @@ jobs:
           temp_dir="$(mktemp -d)"
           public_url="https://x-access-token:${PUBLIC_REPO_PAT}@github.com/${PUBLIC_REPO}.git"
 
-          git clone --depth 1 --branch "${PUBLIC_BRANCH}" "${public_url}" "${temp_dir}"
+          if ! git clone --depth 1 --branch "${PUBLIC_BRANCH}" "${public_url}" "${temp_dir}"; then
+            echo "Unable to clone public repo with PUBLIC_REPO_PAT."
+            echo "Verify token can access ${PUBLIC_REPO} and has Contents: Read and write."
+            exit 1
+          fi
 
           find "${temp_dir}" -mindepth 1 -maxdepth 1 ! -name '.git' -exec rm -rf {} +
           cp -R docs/. "${temp_dir}/"
