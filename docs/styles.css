@@ -1,6 +1,73 @@
 /* import fonts */
 @import url('https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;700&display=swap');
 
+/* Stanford-like site palette (aligned with ibd-litmonitor) */
+:root {
+  --brand-primary: #8C1515;
+  --brand-hover: #B1040E;
+  --brand-dark: #2e2d29;
+  --brand-fog: #f4f4f4;
+  --brand-sand: #d2c295;
+  --brand-link: #006CB8;
+}
+
+html, body {
+  font-family: 'Public Sans', sans-serif;
+  color: var(--brand-dark);
+  background: linear-gradient(180deg, #fffefe 0%, var(--brand-fog) 100%);
+}
+
+h1, h2, h3 {
+  color: var(--brand-primary);
+}
+
+a {
+  color: var(--brand-link);
+}
+
+a:hover {
+  color: var(--brand-hover);
+}
+
+.navbar {
+  background-color: var(--brand-primary) !important;
+  border-bottom: 3px solid var(--brand-sand);
+}
+
+.navbar .navbar-title {
+  font-weight: 700;
+}
+
+.navbar .nav-link {
+  color: #f7f4f4 !important;
+  font-weight: 600;
+}
+
+.navbar .nav-link.active,
+.navbar .nav-link:hover {
+  color: #ffffff !important;
+}
+
+.about-entity {
+  border: 1px solid #e7dfdf;
+  border-top: 4px solid var(--brand-primary);
+  border-radius: 10px;
+  padding: 12px;
+  background: #ffffff;
+}
+
+.about-links .about-link {
+  color: var(--brand-primary) !important;
+}
+
+.about-links .about-link:hover {
+  color: var(--brand-hover) !important;
+}
+
+.callout-note {
+  border-left-color: var(--brand-primary) !important;
+}
+
 /* all formats */
 
 .cvdate {
