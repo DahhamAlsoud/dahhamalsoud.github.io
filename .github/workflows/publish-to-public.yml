@@ -1,0 +1,59 @@
+name: Publish Quarto Site To Public Repo
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  render-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout private source
+        uses: actions/checkout@v4
+
+      - name: Setup Quarto
+        uses: quarto-dev/quarto-actions/setup@v2
+
+      - name: Render website
+        run: quarto render
+
+      - name: Publish docs to public repo
+        env:
+          PUBLIC_REPO: DahhamAlsoud/dahhamalsoud.github.io
+          PUBLIC_BRANCH: main
+          PUBLIC_REPO_PAT: ${{ secrets.PUBLIC_REPO_PAT }}
+        run: |
+          set -euo pipefail
+
+          if [ -z "${PUBLIC_REPO_PAT:-}" ]; then
+            echo "Missing secret: PUBLIC_REPO_PAT"
+            exit 1
+          fi
+
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          temp_dir="$(mktemp -d)"
+          public_url="https://x-access-token:${PUBLIC_REPO_PAT}@github.com/${PUBLIC_REPO}.git"
+
+          git clone --depth 1 --branch "${PUBLIC_BRANCH}" "${public_url}" "${temp_dir}"
+
+          find "${temp_dir}" -mindepth 1 -maxdepth 1 ! -name '.git' -exec rm -rf {} +
+          cp -R docs/. "${temp_dir}/"
+          touch "${temp_dir}/.nojekyll"
+
+          cd "${temp_dir}"
+
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "No website changes to publish."
+            exit 0
+          fi
+
+          git add -A
+          git commit -m "Deploy from private source ${GITHUB_SHA::7}"
+          git push origin "${PUBLIC_BRANCH}"
