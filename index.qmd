@@ -1,6 +1,6 @@
 ---
 title: "Dahham Alsoud"
-image: ./images-figures/blossom-jette-cropped.jpg
+image: ./images-figures/profile-20251229.jpg
 about: 
   template: trestles
   image-shape: round
@@ -22,6 +22,69 @@ format:
     css: styles.css
 ---
 
-### Hi there!
+::: {.hero-wrap}
+<span class="hero-badge">Stanford Medicine | IBD Outcomes Research</span>
 
-#### I'm Dahham, a postdoctoral researcher at Stanford University School of Medicine focusing on inflammatory bowel disease (IBD). My current work investigates molecular and clinical determinants of biologic therapy outcomes using longitudinal real-world data. Through this research, I aim to reduce trial-and-error treatment approaches and strengthen evidence-based clinical decision-making, ultimately improving outcomes and quality of life for individuals living with IBD.
+## Precision IBD Evidence for Better Treatment Decisions
+
+I am a postdoctoral researcher at Stanford University School of Medicine focused on inflammatory bowel disease (IBD). My work investigates molecular and clinical determinants of biologic therapy outcomes using longitudinal real-world data, with the goal of reducing trial-and-error treatment and strengthening evidence-based decision-making.
+
+<div class="hero-actions">
+  <a class="btn-hero btn-primary" href="publications.qmd">Browse Publications</a>
+  <a class="btn-hero btn-outline" href="software.qmd">Explore Software</a>
+</div>
+:::
+
+::: {.metrics-grid}
+<div class="metric-card">
+  <div class="metric-value">25+</div>
+  <div class="metric-label">Peer-reviewed publications</div>
+</div>
+<div class="metric-card">
+  <div class="metric-value">WoS</div>
+  <div class="metric-label">Peer-review activity tracked on Web of Science</div>
+</div>
+<div class="metric-card">
+  <div class="metric-value">AAV-9971-2020</div>
+  <div class="metric-label">Web of Science author profile ID</div>
+</div>
+:::
+
+::: {.metrics-note}
+Peer-review source: [Web of Science Author Record (AAV-9971-2020)](https://www.webofscience.com/wos/author/record/AAV-9971-2020), accessed March 29, 2026.
+:::
+
+## Research Program
+
+:::: {.columns}
+::: {.column width="33%"}
+### Research Focus
+
+- Biologic treatment optimization in ulcerative colitis and Crohn's disease.
+- Biomarker-driven treatment stratification for precision medicine.
+- Comparative effectiveness in real-world multicenter cohorts.
+:::
+
+::: {.column width="33%"}
+### Methods
+
+- Longitudinal observational data science and causal inference.
+- Pharmacokinetic and therapeutic drug monitoring analytics.
+- Reproducible workflows for clinical and translational research.
+:::
+
+::: {.column width="33%"}
+### Clinical Impact
+
+- Actionable evidence to support personalized treatment selection.
+- Improved probability of remission through data-informed decisions.
+- Translation-ready tools for clinicians and multidisciplinary teams.
+:::
+::::
+
+## Current Priorities
+
+- Expanding IBD LitMonitor to improve evidence surveillance and study triage.
+- Developing robust treatment-response modeling pipelines for biologic therapies.
+- Scaling reproducible analysis notebooks that connect methods to clinical interpretation.
+

@@ -5,7 +5,33 @@ format:
     toc: false
 ---
 
-[Leuven update for Clinical Decision Support Tools to predict the therapeutic success of Vedolizumab in patients with Inflammatory Bowel Disease](https://dahham-alsoud.shinyapps.io/vdz-cdst-leuven-shiny/){style="color:#006CB8; font-weight:600"}
+::: {.page-intro}
+Open tools and applications supporting evidence synthesis, clinical decision support, and reproducible biomedical analytics.
+:::
 
-[phdcocktail](https://dahhamalsoud.github.io/phdcocktail/index.html){style="color:#006CB8; font-weight:600"}
+::: {.software-grid}
+::: {.software-card}
+### [IBD LitMonitor](https://dahhamalsoud.github.io/ibd-litmonitor/)
+
+Automated monitoring and structured triage of new IBD literature to accelerate evidence awareness and translational research workflows.
+
+`Web app` `Literature surveillance` `IBD`
+:::
+
+::: {.software-card}
+### [Leuven Update for Clinical Decision Support Tools](https://dahham-alsoud.shinyapps.io/vdz-cdst-leuven-shiny/)
+
+Interactive application to evaluate predictors of vedolizumab therapeutic success in inflammatory bowel disease cohorts.
+
+`Clinical decision support` `Shiny` `Treatment outcomes`
+:::
+
+::: {.software-card}
+### [phdcocktail](https://dahhamalsoud.github.io/phdcocktail/index.html)
+
+Utility toolkit supporting day-to-day research productivity, reproducible analysis, and scientific workflow acceleration.
+
+`Research tooling` `Open source` `Productivity`
+:::
+:::
 

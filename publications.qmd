@@ -5,8 +5,13 @@ format:
     toc: false
 ---
 
+::: {.page-intro}
+Selected publications across IBD therapeutics, translational biomarker research, and clinical outcomes modeling. PubMed links are provided for rapid access.
+:::
+
 ## As a first/senior author
 
+::: {.pub-list}
 -   Breaking the therapeutic ceiling in drug development in ulcerative colitis.\
     [*The Lancet Gastroenterology and Hepatology*]{style="color:#2e2d29"} [*PMID: 34019798*](https://pubmed.ncbi.nlm.nih.gov/34019798/){style="color:#006CB8"}
 -   Assessment of PredictSURE IBD assay in a multinational cohort of patients with inflammatory bowel disease.\
@@ -37,9 +42,11 @@ format:
     [*Inflammatory Bowel Diseases*]{style="color:#2e2d29"} [*PMID: 38460148*](https://pubmed.ncbi.nlm.nih.gov/38460148/){style="color:#006CB8"}
 -   Ustekinumab and vedolizumab exposure is unaffected by pharmacogenetic determinants of anti-TNFs pharmacokinetics.\
     [*Inflammatory Bowel Diseases*]{style="color:#2e2d29"} [*PMID: 38581670*](https://pubmed.ncbi.nlm.nih.gov/38581670/){style="color:#006CB8"}
+:::
 
 ## As a co-author
 
+::: {.pub-list}
 -   Expert recommendations to standardize transcriptomic analysis in inflammatory bowel disease clinical trials.\
     [*Journal of Crohn's and Colitis*]{style="color:#2e2d29"} [*PMID: 40295219*](https://pubmed.ncbi.nlm.nih.gov/40295219/){style="color:#006CB8"}
 -   Tailoring multi-omics to inflammatory bowel diseases: all for one and one for all.\
@@ -60,3 +67,4 @@ format:
     [*Inflammatory Intestinal Diseases*]{style="color:#2e2d29"} [*PMID: 41064350*](https://pubmed.ncbi.nlm.nih.gov/41064350/){style="color:#006CB8"}
 -   Anti-IL 12/23 versus anti-tumor necrosis factor-a in patients with biologically naive Crohn's disease: a systematic review and meta-analysis.\
     [*Inflammatory Intestinal Diseases*]{style="color:#2e2d29"} [*PMID: 40635760*](https://pubmed.ncbi.nlm.nih.gov/40635760/){style="color:#006CB8"}
+:::

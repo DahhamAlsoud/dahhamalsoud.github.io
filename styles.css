@@ -1,28 +1,42 @@
 /* import fonts */
-@import url('https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,700&display=swap');
 
 /* Stanford-like site palette (aligned with ibd-litmonitor) */
 :root {
-  --brand-primary: #8C1515;
-  --brand-hover: #B1040E;
+  --brand-primary: #8c1515;
+  --brand-hover: #b1040e;
   --brand-dark: #2e2d29;
   --brand-fog: #f4f4f4;
   --brand-sand: #d2c295;
-  --brand-link: #006CB8;
+  --brand-link: #006cb8;
+  --brand-ice: #eef5fb;
 }
 
-html, body {
-  font-family: 'Public Sans', sans-serif;
+html,
+body {
+  font-family: "Public Sans", sans-serif;
   color: var(--brand-dark);
-  background: linear-gradient(180deg, #fffefe 0%, var(--brand-fog) 100%);
+  background:
+    radial-gradient(circle at 20% -10%, #f7eaea 0%, rgba(247, 234, 234, 0) 40%),
+    linear-gradient(180deg, #fffefe 0%, var(--brand-fog) 100%);
 }
 
-h1, h2, h3 {
+h1,
+h2,
+h3 {
   color: var(--brand-primary);
+  font-family: "Source Serif 4", serif;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+h2 {
+  margin-top: 1.8rem;
 }
 
 a {
   color: var(--brand-link);
+  text-underline-offset: 2px;
 }
 
 a:hover {
@@ -51,9 +65,10 @@ a:hover {
 .about-entity {
   border: 1px solid #e7dfdf;
   border-top: 4px solid var(--brand-primary);
-  border-radius: 10px;
+  border-radius: 12px;
   padding: 12px;
   background: #ffffff;
+  box-shadow: 0 8px 24px rgba(46, 45, 41, 0.08);
 }
 
 .about-links .about-link {
@@ -64,20 +79,210 @@ a:hover {
   color: var(--brand-hover) !important;
 }
 
+.hero-wrap {
+  background: linear-gradient(110deg, #ffffff 0%, #f9f3f0 100%);
+  border: 1px solid #eadfdf;
+  border-left: 5px solid var(--brand-primary);
+  border-radius: 14px;
+  padding: 1.3rem 1.35rem;
+  margin-bottom: 1.1rem;
+  box-shadow: 0 10px 28px rgba(140, 21, 21, 0.08);
+}
+
+.hero-badge {
+  display: inline-block;
+  background: var(--brand-primary);
+  color: #ffffff;
+  font-size: 0.76rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 700;
+  padding: 0.27rem 0.55rem;
+  border-radius: 999px;
+}
+
+.hero-wrap h2 {
+  margin-top: 0.75rem;
+  margin-bottom: 0.35rem;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-top: 0.9rem;
+}
+
+.btn-hero {
+  display: inline-block;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 8px;
+  padding: 0.5rem 0.86rem;
+  transition: transform 120ms ease, box-shadow 120ms ease;
+}
+
+.btn-hero:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 7px 18px rgba(46, 45, 41, 0.12);
+}
+
+.btn-primary {
+  background: var(--brand-primary);
+  color: #ffffff;
+  border: 1px solid var(--brand-primary);
+}
+
+.btn-primary:hover {
+  color: #ffffff;
+  background: var(--brand-hover);
+  border-color: var(--brand-hover);
+}
+
+.btn-outline {
+  background: #ffffff;
+  color: var(--brand-primary);
+  border: 1px solid var(--brand-primary);
+}
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.8rem;
+  margin: 0.8rem 0 0.5rem 0;
+}
+
+.metric-card {
+  background: #ffffff;
+  border: 1px solid #e9e1e1;
+  border-radius: 12px;
+  padding: 0.88rem;
+  text-align: center;
+  box-shadow: 0 6px 20px rgba(46, 45, 41, 0.06);
+}
+
+.metric-value {
+  font-family: "Source Serif 4", serif;
+  font-weight: 700;
+  color: var(--brand-primary);
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.metric-label {
+  font-size: 0.9rem;
+  margin-top: 0.22rem;
+  color: #4d4c48;
+}
+
+.metrics-note {
+  font-size: 0.83rem;
+  color: #5d5c57;
+  margin-bottom: 0.9rem;
+}
+
+.page-intro {
+  background: #ffffff;
+  border: 1px solid #e8e8e8;
+  border-left: 4px solid var(--brand-primary);
+  border-radius: 10px;
+  padding: 0.9rem 1rem;
+  margin: 0.2rem 0 1rem 0;
+}
+
+.columns .column h3 {
+  margin-top: 0;
+}
+
+.columns .column {
+  background: #ffffff;
+  border: 1px solid #ece8e8;
+  border-radius: 10px;
+  padding: 0.85rem 0.9rem;
+  box-shadow: 0 6px 18px rgba(46, 45, 41, 0.05);
+}
+
+.pub-list ul {
+  margin-top: 0.35rem;
+  padding-left: 1.15rem;
+}
+
+.pub-list li {
+  background: #ffffff;
+  border: 1px solid #ebe5e5;
+  border-radius: 10px;
+  padding: 0.62rem 0.72rem;
+  margin-bottom: 0.64rem;
+  list-style-position: outside;
+}
+
+.software-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.95rem;
+  margin-top: 0.5rem;
+}
+
+.software-card {
+  background: #ffffff;
+  border: 1px solid #e6e0e0;
+  border-top: 4px solid var(--brand-primary);
+  border-radius: 12px;
+  padding: 0.85rem 0.95rem;
+  box-shadow: 0 8px 24px rgba(46, 45, 41, 0.07);
+}
+
+.software-card h3 {
+  margin-top: 0.1rem;
+  margin-bottom: 0.45rem;
+}
+
+.software-card code {
+  background: var(--brand-ice);
+  color: #174160;
+  border: 1px solid #cbdfee;
+  font-size: 0.75rem;
+  padding: 0.12rem 0.36rem;
+  margin-right: 0.2rem;
+}
+
+.software-card p:last-child {
+  margin-bottom: 0.15rem;
+}
+
+.quarto-title-block .quarto-title-banner {
+  background: linear-gradient(90deg, rgba(140, 21, 21, 0.92) 0%, rgba(95, 20, 20, 0.95) 100%);
+}
+
+.page-footer,
+.nav-footer {
+  background: #f4f1ef;
+  border-top: 1px solid #ddd4cf;
+}
+
 .callout-note {
   border-left-color: var(--brand-primary) !important;
 }
 
-/* all formats */
+/* responsive */
+@media (max-width: 900px) {
+  .metrics-grid {
+    grid-template-columns: 1fr;
+  }
 
+  .software-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* all formats */
 .cvdate {
   float: right;
-  font-style: italic
+  font-style: italic;
 }
 
 .print-only {
   display: none;
-  /*color: aquamarine;*/
 }
 
 /* adapt stylesheet for print
@@ -90,34 +295,38 @@ from: https://github.com/quarto-dev/quarto-cli/discussions/2538#discussioncommen
 
 @media print {
   @page {
-      size: a4 portrait;
-      counter-increment: page;
-      @bottom-center {
-        content: counter(page)
-      }
+    size: a4 portrait;
+    counter-increment: page;
+    @bottom-center {
+      content: counter(page);
+    }
   }
+
   .no-print {
-      display: none;
+    display: none;
   }
+
   .print-only {
-      display: block;
+    display: block;
   }
 
   .contact-block {
-      margin-top: 0%;
-      text-align: center;
+    margin-top: 0%;
+    text-align: center;
   }
 
   html {
-    font-family: 'Public Sans', sans-serif;
+    font-family: "Public Sans", sans-serif;
   }
 
   header {
     margin-block-end: 5em;
   }
+
   header h1.title {
-      display: none;
+    display: none;
   }
+
   header .author {
     font-size: 2em;
     font-weight: 900;
@@ -131,20 +340,19 @@ from: https://github.com/quarto-dev/quarto-cli/discussions/2538#discussioncommen
   h2 {
     font-weight: 900;
     text-transform: uppercase;
-    /* color: blueviolet; */
   }
 
   h3 {
     font-weight: 700;
     text-transform: uppercase;
-    /* color: green; */
   }
 
   p {
     font-size: small;
+    text-align: justify;
   }
 
-  ul li{
+  ul li {
     font-size: smaller;
   }
 
@@ -153,8 +361,4 @@ from: https://github.com/quarto-dev/quarto-cli/discussions/2538#discussioncommen
     font-weight: 700;
     color: #36a7e9;
   }
-  
-  p {
-  text-align: justify
-}
 }
