@@ -73,6 +73,10 @@ ul.task-list li input[type="checkbox"] {
 
 
 <link rel="stylesheet" href="styles.css">
+<meta property="og:title" content="Software – Dahham Alsoud">
+<meta property="og:site_name" content="Dahham Alsoud">
+<meta name="twitter:title" content="Software – Dahham Alsoud">
+<meta name="twitter:card" content="summary">
 </head>
 
 <body class="nav-fixed quarto-light">
@@ -142,8 +146,26 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p><a href="https://dahham-alsoud.shinyapps.io/vdz-cdst-leuven-shiny/" style="color:#006CB8; font-weight:600">Leuven update for Clinical Decision Support Tools to predict the therapeutic success of Vedolizumab in patients with Inflammatory Bowel Disease</a></p>
-<p><a href="https://dahhamalsoud.github.io/phdcocktail/index.html" style="color:#006CB8; font-weight:600">phdcocktail</a></p>
+<div class="page-intro">
+<p>Open tools and applications supporting evidence synthesis, clinical decision support, and reproducible biomedical analytics.</p>
+</div>
+<div class="software-grid">
+<section id="ibd-litmonitor" class="level3 software-card">
+<h3 class="anchored" data-anchor-id="ibd-litmonitor"><a href="https://dahhamalsoud.github.io/ibd-litmonitor/">IBD LitMonitor</a></h3>
+<p>Automated monitoring and structured triage of new IBD literature to accelerate evidence awareness and translational research workflows.</p>
+<p><code>Web app</code> <code>Literature surveillance</code> <code>IBD</code></p>
+</section>
+<section id="leuven-update-for-clinical-decision-support-tools" class="level3 software-card">
+<h3 class="anchored" data-anchor-id="leuven-update-for-clinical-decision-support-tools"><a href="https://dahham-alsoud.shinyapps.io/vdz-cdst-leuven-shiny/">Leuven Update for Clinical Decision Support Tools</a></h3>
+<p>Interactive application to evaluate predictors of vedolizumab therapeutic success in inflammatory bowel disease cohorts.</p>
+<p><code>Clinical decision support</code> <code>Shiny</code> <code>Treatment outcomes</code></p>
+</section>
+<section id="phdcocktail" class="level3 software-card">
+<h3 class="anchored" data-anchor-id="phdcocktail"><a href="https://dahhamalsoud.github.io/phdcocktail/index.html">phdcocktail</a></h3>
+<p>Utility toolkit supporting day-to-day research productivity, reproducible analysis, and scientific workflow acceleration.</p>
+<p><code>Research tooling</code> <code>Open source</code> <code>Productivity</code></p>
+</section>
+</div>
 
 
 
@@ -221,7 +243,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/dahhamalsoud\.github\.io\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -549,6 +571,19 @@ ul.task-list li input[type="checkbox"] {
   });
   </script>
 </div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Dahham Alsoud | Stanford Medicine</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p><a href="https://github.com/dahhamalsoud">GitHub</a> | <a href="https://scholar.google.com/citations?user=L_Vs-00AAAAJ&amp;hl=en">Google Scholar</a> | <a href="https://dahhamalsoud.github.io/ibd-litmonitor/">IBD LitMonitor</a></p>
+</div>
+  </div>
+</footer>
 
 
 
