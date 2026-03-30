@@ -1,19 +1,5 @@
 [
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Dahham Alsoud",
-    "section": "",
-    "text": "Hi there!\n\nI’m Dahham, a postdoctoral researcher at Stanford University School of Medicine focusing on inflammatory bowel disease (IBD). My current work investigates molecular and clinical determinants of biologic therapy outcomes using longitudinal real-world data. Through this research, I aim to reduce trial-and-error treatment approaches and strengthen evidence-based clinical decision-making, ultimately improving outcomes and quality of life for individuals living with IBD."
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "Dahham Alsoud",
-    "section": "",
-    "text": "About this site\n\n1 + 1\n\n[1] 2"
-  },
-  {
     "objectID": "publications.html",
     "href": "publications.html",
     "title": "Publications",
@@ -21,11 +7,11 @@
     "text": "Breaking the therapeutic ceiling in drug development in ulcerative colitis.\nThe Lancet Gastroenterology and Hepatology PMID: 34019798\nAssessment of PredictSURE IBD assay in a multinational cohort of patients with inflammatory bowel disease.\nUnited European Gastroenterology Journal PMID: 40641434\nUtility of the serum-based Endoscopic Healing Index in monitoring therapeutic response in ulcerative colitis.\nThe American Journal of Gastroenterology PMID: 37753938\nCalibration, clinical utility and specificity of clinical decision support tools in inflammatory bowel disease.\nClinical Gastroenterology and Hepatology PMID: 39461468 Analysis notebook\nReal-world endoscopic and histological outcomes are correlated with ustekinumab exposure in patients with ulcerative colitis.\nJournal of Crohn’s and Colitis PMID: 3533353\nReal-world effectiveness and safety of risankizumab in patients with moderate-to-severe multi-refractory Crohn’s disease: a Belgian multi-centric cohort study.\nInflammatory Bowel Diseases PMID: 38215029 Analysis notebook\nBest practice for therapeutic drug monitoring of infliximab: position statement from the International Association of Therapeutic Drug Monitoring and Clinical Toxicology.\nTherapeutic Drug Monitoring PMID: 38648666\nMonitoring vedolizumab and ustekinumab drug levels in patients with inflammatory bowel disease: hype or hope?\nCurrent Opinion in Pharmacology PMID: 33039940\nBiomarker discovery for personalized therapy selection in inflammatory bowel diseases: challenges and promises.\nCurrent Research in Pharmacology and Drug Discovery PMID: 35146421\nMirikizumab for ulcerative colitis: a game-changer or just another incremental advance?\nDigestive Diseases and Sciences PMID: 40237908\nComparative effectiveness research to position therapies in ulcerative colitis: how fair are the comparisons?\nClinical Gastroenterology and Hepatology PMID: 35850410\nImmunogenicity is not the root cause for loss of response to anti-TNF agents in patients with IBD in TDM era.\nAlimentary Pharmacology & Therapeutics PMID: 35315101\nThe serum-based Endoscopic Healing Index can monitor therapeutic response in Crohn’s disease.\nJournal of Crohn’s and Colitis PMID: 37178692\nBeyond discrimination: a call for comprehensive assessment of clinical prediction models in inflammatory bowel disease.\nInflammatory Bowel Diseases PMID: 38460148\nUstekinumab and vedolizumab exposure is unaffected by pharmacogenetic determinants of anti-TNFs pharmacokinetics.\nInflammatory Bowel Diseases PMID: 38581670"
   },
   {
-    "objectID": "publications.html#as-a-first-author",
-    "href": "publications.html#as-a-first-author",
+    "objectID": "publications.html#as-a-firstsenior-author",
+    "href": "publications.html#as-a-firstsenior-author",
     "title": "Publications",
     "section": "",
-    "text": "Breaking the therapeutic ceiling in drug development in ulcerative colitis.\nThe Lancet Gastroenterology and Hepatology PMID: 34019798\nUtility of the serum-based Endoscopic Healing Index in monitoring therapeutic response in ulcerative colitis.\nThe American Journal of Gastroenterology PMID: 37753938\nCalibration, clinical utility and specificity of clinical decision support tools in inflammatory bowel disease.\nClinical Gastroenterology and Hepatology PMID: 39461468 Analysis notebook\nReal-world endoscopic and histological outcomes are correlated with ustekinumab exposure in patients with ulcerative colitis.\nJournal of Crohn’s and Colitis PMID: 3533353\nReal-world effectiveness and safety of risankizumab in patients with moderate-to-severe multi-refractory Crohn’s disease: a Belgian multi-centric cohort study.\nInflammatory Bowel Diseases PMID: 38215029 Analysis notebook\nBest practice for therapeutic drug monitoring of infliximab: position statement from the International Association of Therapeutic Drug Monitoring and Clinical Toxicology.\nTherapeutic Drug Monitoring PMID: 38648666\nMonitoring vedolizumab and ustekinumab drug levels in patients with inflammatory bowel disease: hype or hope?\nCurrent Opinion in Pharmacology PMID: 33039940\nBiomarker discovery for personalized therapy selection in inflammatory bowel diseases: challenges and promises.\nCurrent Research in Pharmacology and Drug Discovery PMID: 35146421\nComparative effectiveness research to position therapies in ulcerative colitis: how fair are the comparisons?\nClinical Gastroenterology and Hepatology PMID: 35850410\nImmunogenicity is not the root cause for loss of response to anti-TNF agents in patients with IBD in TDM era.\nAlimentary Pharmacology & Therapeutics PMID: 35315101\nThe serum-based Endoscopic Healing Index can monitor therapeutic response in Crohn’s disease.\nJournal of Crohn’s and Colitis PMID: 37178692\nBeyond discrimination: a call for comprehensive assessment of clinical prediction models in inflammatory bowel disease.\nInflammatory Bowel Diseases PMID: 38460148\nUstekinumab and vedolizumab exposure is unaffected by pharmacogenetic determinants of anti-TNFs pharmacokinetics.\nInflammatory Bowel Diseases PMID: 38581670"
+    "text": "Breaking the therapeutic ceiling in drug development in ulcerative colitis.\nThe Lancet Gastroenterology and Hepatology PMID: 34019798\nAssessment of PredictSURE IBD assay in a multinational cohort of patients with inflammatory bowel disease.\nUnited European Gastroenterology Journal PMID: 40641434\nUtility of the serum-based Endoscopic Healing Index in monitoring therapeutic response in ulcerative colitis.\nThe American Journal of Gastroenterology PMID: 37753938\nCalibration, clinical utility and specificity of clinical decision support tools in inflammatory bowel disease.\nClinical Gastroenterology and Hepatology PMID: 39461468 Analysis notebook\nReal-world endoscopic and histological outcomes are correlated with ustekinumab exposure in patients with ulcerative colitis.\nJournal of Crohn’s and Colitis PMID: 3533353\nReal-world effectiveness and safety of risankizumab in patients with moderate-to-severe multi-refractory Crohn’s disease: a Belgian multi-centric cohort study.\nInflammatory Bowel Diseases PMID: 38215029 Analysis notebook\nBest practice for therapeutic drug monitoring of infliximab: position statement from the International Association of Therapeutic Drug Monitoring and Clinical Toxicology.\nTherapeutic Drug Monitoring PMID: 38648666\nMonitoring vedolizumab and ustekinumab drug levels in patients with inflammatory bowel disease: hype or hope?\nCurrent Opinion in Pharmacology PMID: 33039940\nBiomarker discovery for personalized therapy selection in inflammatory bowel diseases: challenges and promises.\nCurrent Research in Pharmacology and Drug Discovery PMID: 35146421\nMirikizumab for ulcerative colitis: a game-changer or just another incremental advance?\nDigestive Diseases and Sciences PMID: 40237908\nComparative effectiveness research to position therapies in ulcerative colitis: how fair are the comparisons?\nClinical Gastroenterology and Hepatology PMID: 35850410\nImmunogenicity is not the root cause for loss of response to anti-TNF agents in patients with IBD in TDM era.\nAlimentary Pharmacology & Therapeutics PMID: 35315101\nThe serum-based Endoscopic Healing Index can monitor therapeutic response in Crohn’s disease.\nJournal of Crohn’s and Colitis PMID: 37178692\nBeyond discrimination: a call for comprehensive assessment of clinical prediction models in inflammatory bowel disease.\nInflammatory Bowel Diseases PMID: 38460148\nUstekinumab and vedolizumab exposure is unaffected by pharmacogenetic determinants of anti-TNFs pharmacokinetics.\nInflammatory Bowel Diseases PMID: 38581670"
   },
   {
     "objectID": "publications.html#as-a-co-author",
@@ -35,11 +21,11 @@
     "text": "As a co-author\n\nExpert recommendations to standardize transcriptomic analysis in inflammatory bowel disease clinical trials.\nJournal of Crohn’s and Colitis PMID: 40295219\nTailoring multi-omics to inflammatory bowel diseases: all for one and one for all.\nJournal of Crohn’s and Colitis PMID: 35150242\nDrug tissue concentration and STAT3 modulation as determinants of tofacitinib response in ulcerative colitis.\nJournal of Crohn’s and Colitis PMID: 40243193\nLongitudinal monitoring of STAT3 phosphorylation and histologic outcome of tofacitinib therapy in patients with ulcerative colitis.\nAlimentary Pharmacology & Therapeutics PMID: 35484689\nEvaluation of serum cytokines and acute phase proteins as possible pharmacodynamic biomarkers to monitor endoscopic remission during ustekinumab therapy in patients with Crohn’s disease.\nTherapeutic Advances in Gastroenterology PMID: 37655059\nAdalimumab versus ustekinumab as first-line biological in moderate-to-severe Crohn’s disease: real-life cohort from a tertiary referral center.\nEuropean Journal of Gastroenterology and Hepatology PMID: 36062494\nTranslating results from VARSITY to real world: adalimumab vs vedolizumab as first-line biological in moderate to severe IBD.\nInflammatory Bowel Diseases PMID: 34751766\nThe effect of aging on infliximab exposure and response in patients with inflammatory bowel diseases.\nBritish Journal of Clinical Pharmacology PMID: 33604964\nComparative efficacy of IL-12/23 and IL-23 inhibitors for induction and maintenance therapy in moderate-to-severe Crohn’s disease: a systematic review and network meta-analysis.\nInflammatory Intestinal Diseases PMID: 41064350\nAnti-IL 12/23 versus anti-tumor necrosis factor-a in patients with biologically naive Crohn’s disease: a systematic review and meta-analysis.\nInflammatory Intestinal Diseases PMID: 40635760"
   },
   {
-    "objectID": "publications.html#as-a-first-author-hi",
-    "href": "publications.html#as-a-first-author-hi",
-    "title": "Publications",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Dahham Alsoud",
     "section": "",
-    "text": "Real-world endoscopic and histological outcomes are correlated with ustekinumab exposure in patients with ulcerative colitis.\nJournal of Crohn’s and Colitis PMID: 3533353\nThe serum-based Endoscopic Healing Index can monitor therapeutic response in Crohn’s disease.\nJournal of Crohn’s and Colitis PMID: 37178692\nBreaking the therapeutic ceiling in drug development in ulcerative colitis.\nThe Lancet Gastroenterology and Hepatology PMID: 34019798\nBiomarker discovery for personalized therapy selection in inflammatory bowel diseases: challenges and promises.\nCurrent Research in Pharmacology and Drug Discovery PMID: 35146421\nMonitoring vedolizumab and ustekinumab drug levels in patients with inflammatory bowel disease: hype or hope?\nCurrent Opinion in Pharmacology PMID: 33039940\nComparative effectiveness research to position therapies in ulcerative colitis: how fair are the comparisons?\nClinical Gastroenterology and Hepatology PMID: 35850410\nImmunogenicity is not the root cause for loss of response to anti-TNF agents in patients with IBD in TDM era.\nAlimentary Pharmacology & Therapeutics PMID: 35315101"
+    "text": "Hi there!\n\nI’m Dahham, a postdoctoral researcher at Stanford University School of Medicine focusing on inflammatory bowel disease (IBD). My current work investigates molecular and clinical determinants of biologic therapy outcomes using longitudinal real-world data. Through this research, I aim to reduce trial-and-error treatment approaches and strengthen evidence-based clinical decision-making, ultimately improving outcomes and quality of life for individuals living with IBD."
   },
   {
     "objectID": "cv-dahhamalsoud.html",
@@ -84,11 +70,53 @@
     "text": "Computational Biology Skills\n\nScripting: R, Python, and Unix for data manipulation, visualization, and predictive/bioinformatic analyses.\nBioinformatic algorithms and packages: proteomics, bulk and single-cell transcriptomics, spatial transcriptomics, metagenomics, metabolomics and multi-omics integration.\nQuarto Publishing: articles, presentations, dashboards, and websites.\nPackage Development: R, Python, and Bioconductor.\nWeb Applications Development: using Shiny, with basic knowledge of HTML, CSS, and JavaScript."
   },
   {
-    "objectID": "software.html#phdcocktail",
-    "href": "software.html#phdcocktail",
-    "title": "Software",
-    "section": "phdcocktail",
-    "text": "phdcocktail"
+    "objectID": "PRIVATE_PUBLIC_MIGRATION.html",
+    "href": "PRIVATE_PUBLIC_MIGRATION.html",
+    "title": "Private Source + Public Site Migration",
+    "section": "",
+    "text": "This project currently points to the public repo DahhamAlsoud/dahhamalsoud.github.io.\nGoal: - Source code in a private repo. - Rendered website in public dahhamalsoud.github.io only.\n\n\nCreate a new private repository (example name: dahhamalsoud-site-src). Do not initialize it with README or license.\n\n\n\nRun these commands from this project folder:\ngit remote rename origin public-site\ngit remote add origin https://github.com/DahhamAlsoud/dahhamalsoud-site-src.git\ngit push -u origin main\nAfter this: - origin = private source repo - public-site = public website repo\n\n\n\nCreate a Fine-grained Personal Access Token with: - Repository access: DahhamAlsoud/dahhamalsoud.github.io - Permissions: Contents: Read and write\nAdd it in the private source repo secrets as: - Name: PUBLIC_REPO_PAT - Value: the token\n\n\n\nIn DahhamAlsoud/dahhamalsoud.github.io settings: - Pages -&gt; Build and deployment -&gt; Source: Deploy from a branch - Branch: main and folder / (root)\n\n\n\nOnly do this after private repo is ready and the workflow exists. This rewrites the public repo history to output-only files.\nquarto render\n$TempDir = Join-Path $env:TEMP (\"public-site-clean-\" + [guid]::NewGuid().ToString())\ngit clone https://github.com/DahhamAlsoud/dahhamalsoud.github.io.git $TempDir\nSet-Location $TempDir\ngit checkout --orphan clean-main\nGet-ChildItem -Force | Where-Object { $_.Name -ne '.git' } | Remove-Item -Recurse -Force\nCopy-Item -Path \"C:\\Users\\dalsoud\\OneDrive\\Academic\\dahhamalsoud.github.io\\docs\\*\" -Destination . -Recurse -Force\nNew-Item -ItemType File -Path .nojekyll -Force | Out-Null\ngit add -A\ngit commit -m \"Reset to published site only\"\ngit branch -M main\ngit push --force origin main\n\n\n\n\nEdit source only in private repo.\nPush to private main.\nAction Publish Quarto Site To Public Repo updates public repo automatically."
+  },
+  {
+    "objectID": "PRIVATE_PUBLIC_MIGRATION.html#create-private-source-repository-github-ui",
+    "href": "PRIVATE_PUBLIC_MIGRATION.html#create-private-source-repository-github-ui",
+    "title": "Private Source + Public Site Migration",
+    "section": "",
+    "text": "Create a new private repository (example name: dahhamalsoud-site-src). Do not initialize it with README or license."
+  },
+  {
+    "objectID": "PRIVATE_PUBLIC_MIGRATION.html#repoint-this-local-folder-to-private-repo",
+    "href": "PRIVATE_PUBLIC_MIGRATION.html#repoint-this-local-folder-to-private-repo",
+    "title": "Private Source + Public Site Migration",
+    "section": "",
+    "text": "Run these commands from this project folder:\ngit remote rename origin public-site\ngit remote add origin https://github.com/DahhamAlsoud/dahhamalsoud-site-src.git\ngit push -u origin main\nAfter this: - origin = private source repo - public-site = public website repo"
+  },
+  {
+    "objectID": "PRIVATE_PUBLIC_MIGRATION.html#create-token-and-secret-for-deployment",
+    "href": "PRIVATE_PUBLIC_MIGRATION.html#create-token-and-secret-for-deployment",
+    "title": "Private Source + Public Site Migration",
+    "section": "",
+    "text": "Create a Fine-grained Personal Access Token with: - Repository access: DahhamAlsoud/dahhamalsoud.github.io - Permissions: Contents: Read and write\nAdd it in the private source repo secrets as: - Name: PUBLIC_REPO_PAT - Value: the token"
+  },
+  {
+    "objectID": "PRIVATE_PUBLIC_MIGRATION.html#enable-github-pages-in-public-repo",
+    "href": "PRIVATE_PUBLIC_MIGRATION.html#enable-github-pages-in-public-repo",
+    "title": "Private Source + Public Site Migration",
+    "section": "",
+    "text": "In DahhamAlsoud/dahhamalsoud.github.io settings: - Pages -&gt; Build and deployment -&gt; Source: Deploy from a branch - Branch: main and folder / (root)"
+  },
+  {
+    "objectID": "PRIVATE_PUBLIC_MIGRATION.html#one-time-cleanup-of-public-repo-to-remove-source-files",
+    "href": "PRIVATE_PUBLIC_MIGRATION.html#one-time-cleanup-of-public-repo-to-remove-source-files",
+    "title": "Private Source + Public Site Migration",
+    "section": "",
+    "text": "Only do this after private repo is ready and the workflow exists. This rewrites the public repo history to output-only files.\nquarto render\n$TempDir = Join-Path $env:TEMP (\"public-site-clean-\" + [guid]::NewGuid().ToString())\ngit clone https://github.com/DahhamAlsoud/dahhamalsoud.github.io.git $TempDir\nSet-Location $TempDir\ngit checkout --orphan clean-main\nGet-ChildItem -Force | Where-Object { $_.Name -ne '.git' } | Remove-Item -Recurse -Force\nCopy-Item -Path \"C:\\Users\\dalsoud\\OneDrive\\Academic\\dahhamalsoud.github.io\\docs\\*\" -Destination . -Recurse -Force\nNew-Item -ItemType File -Path .nojekyll -Force | Out-Null\ngit add -A\ngit commit -m \"Reset to published site only\"\ngit branch -M main\ngit push --force origin main"
+  },
+  {
+    "objectID": "PRIVATE_PUBLIC_MIGRATION.html#ongoing-workflow",
+    "href": "PRIVATE_PUBLIC_MIGRATION.html#ongoing-workflow",
+    "title": "Private Source + Public Site Migration",
+    "section": "",
+    "text": "Edit source only in private repo.\nPush to private main.\nAction Publish Quarto Site To Public Repo updates public repo automatically."
   },
   {
     "objectID": "software.html",
@@ -96,19 +124,5 @@
     "title": "Software",
     "section": "",
     "text": "Leuven update for Clinical Decision Support Tools to predict the therapeutic success of Vedolizumab in patients with Inflammatory Bowel Disease\nphdcocktail"
-  },
-  {
-    "objectID": "index.html#im-dahham-an-instructor-and-postdoctoral-researcher-at-stanford-university-school-of-medicine-focusing-on-inflammatory-bowel-disease.-my-current-work-investigates-molecular-and-clinical-determinants-of-biologic-therapy-outcomes-using-longitudinal-real-world-data.-through-this-research-i-aim-to-reduce-trial-and-error-treatment-approaches-and-strengthen-evidence-based-clinical-decision-making-ultimately-improving-outcomes-and-quality-of-life-for-individuals-living-with-ibd.",
-    "href": "index.html#im-dahham-an-instructor-and-postdoctoral-researcher-at-stanford-university-school-of-medicine-focusing-on-inflammatory-bowel-disease.-my-current-work-investigates-molecular-and-clinical-determinants-of-biologic-therapy-outcomes-using-longitudinal-real-world-data.-through-this-research-i-aim-to-reduce-trial-and-error-treatment-approaches-and-strengthen-evidence-based-clinical-decision-making-ultimately-improving-outcomes-and-quality-of-life-for-individuals-living-with-ibd.",
-    "title": "Dahham Alsoud",
-    "section": "I’m Dahham, an instructor and postdoctoral researcher at Stanford University School of Medicine focusing on inflammatory bowel disease. My current work investigates molecular and clinical determinants of biologic therapy outcomes using longitudinal real-world data. Through this research, I aim to reduce trial-and-error treatment approaches and strengthen evidence-based clinical decision-making, ultimately improving outcomes and quality of life for individuals living with IBD.",
-    "text": "I’m Dahham, an instructor and postdoctoral researcher at Stanford University School of Medicine focusing on inflammatory bowel disease. My current work investigates molecular and clinical determinants of biologic therapy outcomes using longitudinal real-world data. Through this research, I aim to reduce trial-and-error treatment approaches and strengthen evidence-based clinical decision-making, ultimately improving outcomes and quality of life for individuals living with IBD."
-  },
-  {
-    "objectID": "publications.html#as-a-firstsenior-author",
-    "href": "publications.html#as-a-firstsenior-author",
-    "title": "Publications",
-    "section": "",
-    "text": "Breaking the therapeutic ceiling in drug development in ulcerative colitis.\nThe Lancet Gastroenterology and Hepatology PMID: 34019798\nAssessment of PredictSURE IBD assay in a multinational cohort of patients with inflammatory bowel disease.\nUnited European Gastroenterology Journal PMID: 40641434\nUtility of the serum-based Endoscopic Healing Index in monitoring therapeutic response in ulcerative colitis.\nThe American Journal of Gastroenterology PMID: 37753938\nCalibration, clinical utility and specificity of clinical decision support tools in inflammatory bowel disease.\nClinical Gastroenterology and Hepatology PMID: 39461468 Analysis notebook\nReal-world endoscopic and histological outcomes are correlated with ustekinumab exposure in patients with ulcerative colitis.\nJournal of Crohn’s and Colitis PMID: 3533353\nReal-world effectiveness and safety of risankizumab in patients with moderate-to-severe multi-refractory Crohn’s disease: a Belgian multi-centric cohort study.\nInflammatory Bowel Diseases PMID: 38215029 Analysis notebook\nBest practice for therapeutic drug monitoring of infliximab: position statement from the International Association of Therapeutic Drug Monitoring and Clinical Toxicology.\nTherapeutic Drug Monitoring PMID: 38648666\nMonitoring vedolizumab and ustekinumab drug levels in patients with inflammatory bowel disease: hype or hope?\nCurrent Opinion in Pharmacology PMID: 33039940\nBiomarker discovery for personalized therapy selection in inflammatory bowel diseases: challenges and promises.\nCurrent Research in Pharmacology and Drug Discovery PMID: 35146421\nMirikizumab for ulcerative colitis: a game-changer or just another incremental advance?\nDigestive Diseases and Sciences PMID: 40237908\nComparative effectiveness research to position therapies in ulcerative colitis: how fair are the comparisons?\nClinical Gastroenterology and Hepatology PMID: 35850410\nImmunogenicity is not the root cause for loss of response to anti-TNF agents in patients with IBD in TDM era.\nAlimentary Pharmacology & Therapeutics PMID: 35315101\nThe serum-based Endoscopic Healing Index can monitor therapeutic response in Crohn’s disease.\nJournal of Crohn’s and Colitis PMID: 37178692\nBeyond discrimination: a call for comprehensive assessment of clinical prediction models in inflammatory bowel disease.\nInflammatory Bowel Diseases PMID: 38460148\nUstekinumab and vedolizumab exposure is unaffected by pharmacogenetic determinants of anti-TNFs pharmacokinetics.\nInflammatory Bowel Diseases PMID: 38581670"
   }
 ]
