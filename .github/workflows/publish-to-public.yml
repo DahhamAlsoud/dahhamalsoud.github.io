@@ -15,12 +15,14 @@ jobs:
     steps:
       - name: Checkout private source
         uses: actions/checkout@v4
+        with:
+          persist-credentials: false
 
       - name: Setup Quarto
         uses: quarto-dev/quarto-actions/setup@v2
 
       - name: Render website
-        run: quarto render
+        run: quarto render --no-execute
 
       - name: Publish docs to public repo
         env:
@@ -32,6 +34,12 @@ jobs:
 
           if [ -z "${PUBLIC_REPO_PAT:-}" ]; then
             echo "Missing secret: PUBLIC_REPO_PAT"
+            echo "Create it in private repo Settings > Secrets and variables > Actions."
+            exit 1
+          fi
+
+          if [ ! -d "docs" ]; then
+            echo "Expected docs/ after render, but it was not found."
             exit 1
           fi
 
