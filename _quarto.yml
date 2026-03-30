@@ -13,6 +13,8 @@ website:
       - href: index.qmd
         text: Home
       - href: publications.qmd
+      - text: IBD LitMonitor
+        href: https://dahhamalsoud.github.io/ibd-litmonitor/
       - href: software.qmd
 
 format:
