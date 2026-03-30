@@ -4,35 +4,14 @@
     "href": "software.html",
     "title": "Software",
     "section": "",
-    "text": "Open tools and applications supporting evidence synthesis, clinical decision support, and reproducible biomedical analytics.\n\n\n\nIBD LitMonitor\nAutomated monitoring and structured triage of new IBD literature to accelerate evidence awareness and translational research workflows.\nWeb app Literature surveillance IBD\n\n\nLeuven Update for Clinical Decision Support Tools\nInteractive application to evaluate predictors of vedolizumab therapeutic success in inflammatory bowel disease cohorts.\nClinical decision support Shiny Treatment outcomes\n\n\nphdcocktail\nUtility toolkit supporting day-to-day research productivity, reproducible analysis, and scientific workflow acceleration.\nResearch tooling Open source Productivity"
+    "text": "Open tools and applications supporting evidence synthesis, clinical decision support, and reproducible biomedical analytics.\n\n\n\nIBD LitMonitor\nAutomated monitoring and structured triage of new IBD literature to accelerate evidence awareness and translational research workflows.\nWeb app Literature surveillance IBD\n\n\nLeuven Update for Clinical Decision Support Tools\nClinical decision-support interface for healthcare providers in Belgium to estimate vedolizumab therapeutic success probabilities in Crohn’s disease and ulcerative colitis using Leuven-updated local models alongside the original CDST models.\nClinical decision support Vedolizumab CD/UC Belgium\n\n\nphdcocktail\nUtility toolkit supporting day-to-day research productivity, reproducible analysis, and scientific workflow acceleration.\nResearch tooling Open source Productivity"
   },
   {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Dahham Alsoud",
     "section": "",
-    "text": "Stanford Medicine | IBD Outcomes Research\n\n\nI am a postdoctoral researcher at Stanford University School of Medicine focused on inflammatory bowel disease (IBD). My work investigates molecular and clinical determinants of biologic therapy outcomes using longitudinal real-world data, with the goal of reducing trial-and-error treatment and strengthening evidence-based decision-making.\n\nBrowse Publications Explore Software"
-  },
-  {
-    "objectID": "index.html#precision-ibd-evidence-for-better-treatment-decisions",
-    "href": "index.html#precision-ibd-evidence-for-better-treatment-decisions",
-    "title": "Dahham Alsoud",
-    "section": "",
-    "text": "I am a postdoctoral researcher at Stanford University School of Medicine focused on inflammatory bowel disease (IBD). My work investigates molecular and clinical determinants of biologic therapy outcomes using longitudinal real-world data, with the goal of reducing trial-and-error treatment and strengthening evidence-based decision-making.\n\nBrowse Publications Explore Software"
-  },
-  {
-    "objectID": "index.html#research-program",
-    "href": "index.html#research-program",
-    "title": "Dahham Alsoud",
-    "section": "Research Program",
-    "text": "Research Program\n\n\n\nResearch Focus\n\nBiologic treatment optimization in ulcerative colitis and Crohn’s disease.\nBiomarker-driven treatment stratification for precision medicine.\nComparative effectiveness in real-world multicenter cohorts.\n\n\n\n\nMethods\n\nLongitudinal observational data science and causal inference.\nPharmacokinetic and therapeutic drug monitoring analytics.\nReproducible workflows for clinical and translational research.\n\n\n\n\nClinical Impact\n\nActionable evidence to support personalized treatment selection.\nImproved probability of remission through data-informed decisions.\nTranslation-ready tools for clinicians and multidisciplinary teams."
-  },
-  {
-    "objectID": "index.html#current-priorities",
-    "href": "index.html#current-priorities",
-    "title": "Dahham Alsoud",
-    "section": "Current Priorities",
-    "text": "Current Priorities\n\nExpanding IBD LitMonitor to improve evidence surveillance and study triage.\nDeveloping robust treatment-response modeling pipelines for biologic therapies.\nScaling reproducible analysis notebooks that connect methods to clinical interpretation."
+    "text": "Hi there!\n\nI’m Dahham, a postdoctoral researcher at Stanford University School of Medicine focusing on inflammatory bowel disease (IBD). My current work investigates molecular and clinical determinants of biologic therapy outcomes using longitudinal real-world data. Through this research, I aim to reduce trial-and-error treatment approaches and strengthen evidence-based clinical decision-making, ultimately improving outcomes and quality of life for individuals living with IBD."
   },
   {
     "objectID": "publications.html",
