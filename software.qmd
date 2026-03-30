@@ -21,9 +21,9 @@ Automated monitoring and structured triage of new IBD literature to accelerate e
 ::: {.software-card}
 ### [Leuven Update for Clinical Decision Support Tools](https://dahham-alsoud.shinyapps.io/vdz-cdst-leuven-shiny/)
 
-Interactive application to evaluate predictors of vedolizumab therapeutic success in inflammatory bowel disease cohorts.
+Clinical decision-support interface for healthcare providers in Belgium to estimate vedolizumab therapeutic success probabilities in Crohn's disease and ulcerative colitis using Leuven-updated local models alongside the original CDST models.
 
-`Clinical decision support` `Shiny` `Treatment outcomes`
+`Clinical decision support` `Vedolizumab` `CD/UC` `Belgium`
 :::
 
 ::: {.software-card}
