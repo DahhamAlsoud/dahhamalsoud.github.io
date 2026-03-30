@@ -17,7 +17,7 @@ format:
 -   Calibration, clinical utility and specificity of clinical decision support tools in inflammatory bowel disease.\
     [*Clinical Gastroenterology and Hepatology*]{style="color:#2e2d29"} [*PMID: 39461468*](https://pubmed.ncbi.nlm.nih.gov/39461468/){style="color:#006CB8"} [*Analysis notebook*](./analysis-notebooks/report-cdst-evaluation-leuven.html){style="color:#8C1515"}
 -   Real-world endoscopic and histological outcomes are correlated with ustekinumab exposure in patients with ulcerative colitis.\
-    [*Journal of Crohn's and Colitis*]{style="color:#2e2d29"} [*PMID: 3533353*](https://pubmed.ncbi.nlm.nih.gov/35533353/){style="color:#006CB8"}
+    [*Journal of Crohn's and Colitis*]{style="color:#2e2d29"} [*PMID: 35533353*](https://pubmed.ncbi.nlm.nih.gov/35533353/){style="color:#006CB8"}
 -   Real-world effectiveness and safety of risankizumab in patients with moderate-to-severe multi-refractory Crohn's disease: a Belgian multi-centric cohort study.\
     [*Inflammatory Bowel Diseases*]{style="color:#2e2d29"} [*PMID: 38215029*](https://pubmed.ncbi.nlm.nih.gov/38215029/){style="color:#006CB8"} [*Analysis notebook*](./analysis-notebooks/report-realworld-risankizumab-belgium.html){style="color:#8C1515"}
 -   Best practice for therapeutic drug monitoring of infliximab: position statement from the International Association of Therapeutic Drug Monitoring and Clinical Toxicology.\

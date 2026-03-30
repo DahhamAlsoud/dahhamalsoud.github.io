@@ -1,6 +1,5 @@
 # Canonical known PMIDs for automated publication updates.
 # One PMID per line.
-3533353
 33039940
 33604964
 34019798
