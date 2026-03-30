@@ -82,10 +82,11 @@ a:hover {
 /* Show more of the profile photo (less crop, larger display) */
 .about-entity .about-image,
 .about-entity .about-image.round {
-  width: min(40em, 100%) !important;
+  width: min(44em, 100%) !important;
   height: auto !important;
   max-width: 100%;
   object-fit: contain !important;
+  object-position: center center !important;
   border-radius: 16px !important;
 }
 

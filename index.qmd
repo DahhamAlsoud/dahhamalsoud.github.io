@@ -3,8 +3,7 @@ title: "Dahham Alsoud"
 image: ./images-figures/profile-20251229.jpg
 about: 
   template: trestles
-  image-shape: round
-  image-width: 32em
+  image-width: 30em
   links:
     - icon: github
       href: https://github.com/dahhamalsoud

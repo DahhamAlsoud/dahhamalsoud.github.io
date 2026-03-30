@@ -5,10 +5,6 @@ format:
     toc: false
 ---
 
-::: {.page-intro}
-Selected publications across IBD therapeutics, translational biomarker research, and clinical outcomes modeling. PubMed links are provided for rapid access.
-:::
-
 ## As a first/senior author
 
 ::: {.pub-list}
