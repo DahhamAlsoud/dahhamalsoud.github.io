@@ -58,6 +58,8 @@ jobs:
 
           find "${temp_dir}" -mindepth 1 -maxdepth 1 ! -name '.git' -exec rm -rf {} +
           cp -R docs/. "${temp_dir}/"
+          mkdir -p "${temp_dir}/docs"
+          cp -R docs/. "${temp_dir}/docs/"
           touch "${temp_dir}/.nojekyll"
 
           cd "${temp_dir}"
