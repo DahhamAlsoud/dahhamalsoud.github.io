@@ -1,0 +1,42 @@
+name: Weekly Publications And Downloads Refresh
+
+on:
+  schedule:
+    - cron: "0 14 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  refresh-content:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout private source
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run weekly content updater
+        run: python scripts/weekly_content_update.py
+
+      - name: Create pull request with updates
+        uses: peter-evans/create-pull-request@v6
+        with:
+          commit-message: "chore: weekly publications and downloads refresh"
+          title: "chore: weekly publications and downloads refresh"
+          body: |
+            Automated weekly content refresh:
+            - updates `phdcocktail` download count in `software.qmd`
+            - checks PubMed for new PMIDs for Dahham Alsoud
+            - appends new publication entries to `publications.qmd`
+            - updates `data/known_pmids.txt`
+          branch: codex/weekly-content-refresh
+          delete-branch: true
+          labels: |
+            automated
+            content-update

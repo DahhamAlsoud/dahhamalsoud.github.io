@@ -43,6 +43,8 @@ format:
 ## As a co-author
 
 ::: {.pub-list}
+-   Interleukin 12/23 and interleukin 23 inhibitors for moderate-to-severe ulcerative colitis: a systematic review and network meta-analysis.\
+    [*Annals of gastroenterology*]{style="color:#2e2d29"} [*PMID: 41586395*](https://pubmed.ncbi.nlm.nih.gov/41586395/){style="color:#006CB8"}
 -   Expert recommendations to standardize transcriptomic analysis in inflammatory bowel disease clinical trials.\
     [*Journal of Crohn's and Colitis*]{style="color:#2e2d29"} [*PMID: 40295219*](https://pubmed.ncbi.nlm.nih.gov/40295219/){style="color:#006CB8"}
 -   Tailoring multi-omics to inflammatory bowel diseases: all for one and one for all.\
