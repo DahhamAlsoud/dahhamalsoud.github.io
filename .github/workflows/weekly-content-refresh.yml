@@ -6,8 +6,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
-  pull-requests: write
+  contents: read
 
 jobs:
   refresh-content:
@@ -21,22 +20,16 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Run weekly content updater
+      - name: Run weekly content report
         run: python scripts/weekly_content_update.py
 
-      - name: Create pull request with updates
-        uses: peter-evans/create-pull-request@v6
+      - name: Publish report in workflow summary
+        run: |
+          cat reports/weekly-content-report.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload markdown report artifact
+        uses: actions/upload-artifact@v4
         with:
-          commit-message: "chore: weekly publications and downloads refresh"
-          title: "chore: weekly publications and downloads refresh"
-          body: |
-            Automated weekly content refresh:
-            - updates `phdcocktail` download count in `software.qmd`
-            - checks PubMed for new PMIDs for Dahham Alsoud
-            - appends new publication entries to `publications.qmd`
-            - updates `data/known_pmids.txt`
-          branch: codex/weekly-content-refresh
-          delete-branch: true
-          labels: |
-            automated
-            content-update
+          name: weekly-content-report-${{ github.run_number }}
+          path: reports/weekly-content-report.md
+          if-no-files-found: error

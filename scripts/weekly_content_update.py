@@ -1,11 +1,8 @@
 #!/usr/bin/env python3
-"""Weekly content refresh for publications and software download metrics.
+"""Generate a weekly markdown report for downloads and PubMed deltas.
 
-Updates:
-- publications.qmd: discovers new PubMed PMIDs for Dahham Alsoud and appends
-  entries into the correct section (first/senior vs co-author).
-- software.qmd: refreshes phdcocktail download count from CRAN logs.
-- data/known_pmids.txt: updates canonical PMID baseline for delta checks.
+This script does not modify site content or open pull requests. It writes:
+- reports/weekly-content-report.md
 """
 
 from __future__ import annotations
@@ -21,9 +18,8 @@ from typing import Dict, Iterable, List, Sequence
 
 
 ROOT = Path(__file__).resolve().parents[1]
-PUBLICATIONS_PATH = ROOT / "publications.qmd"
-SOFTWARE_PATH = ROOT / "software.qmd"
 KNOWN_PMIDS_PATH = ROOT / "data" / "known_pmids.txt"
+REPORT_PATH = ROOT / "reports" / "weekly-content-report.md"
 
 PUBMED_SEARCH_TERM = '(Alsoud D[Author] OR "Alsoud Dahham"[Author])'
 PUBMED_DB = "pubmed"
@@ -36,7 +32,7 @@ def fetch_json(url: str) -> object:
     request = urllib.request.Request(
         url,
         headers={
-            "User-Agent": "dahhamalsoud-site-updater/1.0 (+https://github.com/DahhamAlsoud/dahhamalsoud-site-src)",
+            "User-Agent": "dahhamalsoud-site-monitor/1.0 (+https://github.com/DahhamAlsoud/dahhamalsoud-site-src)",
             "Accept": "application/json",
         },
     )
@@ -48,13 +44,6 @@ def clean_text(value: str) -> str:
     return re.sub(r"\s+", " ", value).strip()
 
 
-def extract_pmids(text: str) -> set[str]:
-    """Extract canonical PMIDs from both labels and PubMed links."""
-    label_ids = set(re.findall(r"PMID:\s*([0-9]+)", text))
-    link_ids = set(re.findall(r"pubmed\.ncbi\.nlm\.nih\.gov/([0-9]+)/", text))
-    return label_ids | link_ids
-
-
 def load_known_pmids(path: Path) -> set[str]:
     if not path.exists():
         return set()
@@ -64,18 +53,6 @@ def load_known_pmids(path: Path) -> set[str]:
         if line and not line.startswith("#") and line.isdigit():
             values.add(line)
     return values
-
-
-def save_known_pmids(path: Path, pmids: Iterable[str]) -> None:
-    path.parent.mkdir(parents=True, exist_ok=True)
-    sorted_pmids = sorted(set(pmids), key=lambda x: int(x))
-    body = [
-        "# Canonical known PMIDs for automated publication updates.",
-        "# One PMID per line.",
-        *sorted_pmids,
-        "",
-    ]
-    path.write_text("\n".join(body), encoding="utf-8")
 
 
 def fetch_pubmed_pmids() -> List[str]:
@@ -124,6 +101,7 @@ def fetch_pubmed_summaries(pmids: Sequence[str]) -> Dict[str, Dict[str, object]]
             journal = clean_text(
                 str(rec.get("fulljournalname") or rec.get("source") or "Journal")
             )
+            pub_date = clean_text(str(rec.get("pubdate") or "N/A"))
             authors_obj = rec.get("authors", [])
             authors: List[str] = []
             if isinstance(authors_obj, list):
@@ -134,104 +112,11 @@ def fetch_pubmed_summaries(pmids: Sequence[str]) -> Dict[str, Dict[str, object]]
             result[str(pmid)] = {
                 "title": title,
                 "journal": journal,
+                "pub_date": pub_date,
                 "authors": authors,
             }
 
     return result
-
-
-def classify_author_role(authors: Sequence[str]) -> str:
-    normalized = [a.lower() for a in authors]
-    hits = [i for i, name in enumerate(normalized) if "alsoud" in name]
-    if not hits:
-        return "co"
-    if 0 in hits or (len(normalized) - 1) in hits:
-        return "first_senior"
-    return "co"
-
-
-def format_publication_entry(title: str, journal: str, pmid: str) -> List[str]:
-    safe_title = title.rstrip(".").strip()
-    safe_journal = journal.strip()
-    return [
-        f"-   {safe_title}.\\",
-        f"    [*{safe_journal}*]{{style=\"color:#2e2d29\"}} [*PMID: {pmid}*](https://pubmed.ncbi.nlm.nih.gov/{pmid}/){{style=\"color:#006CB8\"}}",
-    ]
-
-
-def insert_entries_after_section(
-    text: str, heading: str, entries: Sequence[List[str]]
-) -> str:
-    if not entries:
-        return text
-
-    lines = text.splitlines()
-    heading_idx = next((i for i, line in enumerate(lines) if line.strip() == heading), -1)
-    if heading_idx < 0:
-        raise RuntimeError(f"Heading not found: {heading}")
-
-    block_start = -1
-    for i in range(heading_idx + 1, len(lines)):
-        if lines[i].strip() == "::: {.pub-list}":
-            block_start = i
-            break
-    if block_start < 0:
-        raise RuntimeError(f"pub-list block not found for heading: {heading}")
-
-    insert_at = block_start + 1
-    while insert_at < len(lines) and lines[insert_at].strip() == "":
-        insert_at += 1
-
-    new_lines: List[str] = []
-    for entry in entries:
-        new_lines.extend(entry)
-
-    lines[insert_at:insert_at] = new_lines
-    return "\n".join(lines) + ("\n" if text.endswith("\n") else "")
-
-
-def update_publications() -> int:
-    content = PUBLICATIONS_PATH.read_text(encoding="utf-8")
-    existing_pmids = extract_pmids(content)
-    known_pmids = load_known_pmids(KNOWN_PMIDS_PATH) | existing_pmids
-
-    candidate_pmids = fetch_pubmed_pmids()
-    new_pmids = [p for p in candidate_pmids if p not in known_pmids]
-    summaries = fetch_pubmed_summaries(new_pmids)
-
-    first_senior_entries: List[List[str]] = []
-    co_author_entries: List[List[str]] = []
-    added_pmids: List[str] = []
-
-    for pmid in new_pmids:
-        summary = summaries.get(pmid)
-        if not summary:
-            continue
-        title = clean_text(str(summary.get("title", "")))
-        journal = clean_text(str(summary.get("journal", "")))
-        authors = summary.get("authors", [])
-        if not title or not journal:
-            continue
-
-        entry = format_publication_entry(title, journal, pmid)
-        role = classify_author_role(authors if isinstance(authors, list) else [])
-        if role == "first_senior":
-            first_senior_entries.append(entry)
-        else:
-            co_author_entries.append(entry)
-        added_pmids.append(pmid)
-
-    updated = content
-    updated = insert_entries_after_section(
-        updated, "## As a first/senior author", first_senior_entries
-    )
-    updated = insert_entries_after_section(updated, "## As a co-author", co_author_entries)
-
-    if updated != content:
-        PUBLICATIONS_PATH.write_text(updated, encoding="utf-8")
-
-    save_known_pmids(KNOWN_PMIDS_PATH, known_pmids | set(added_pmids))
-    return len(added_pmids)
 
 
 def fetch_cran_download_total(package: str, start_date: str, end_date: str) -> int:
@@ -249,24 +134,96 @@ def fetch_cran_download_total(package: str, start_date: str, end_date: str) -> i
     return downloads
 
 
-def update_downloads() -> bool:
-    content = SOFTWARE_PATH.read_text(encoding="utf-8")
-    today = dt.date.today().isoformat()
-    downloads = fetch_cran_download_total(CRAN_PACKAGE, CRAN_START_DATE, today)
-    replacement = f"Downloads: **{downloads:,}**"
-    updated = re.sub(r"Downloads:\s*\*\*[0-9,]+\*\*", replacement, content, count=1)
-    if updated != content:
-        SOFTWARE_PATH.write_text(updated, encoding="utf-8")
-        return True
-    return False
+def build_markdown_report(
+    generated_at: dt.datetime,
+    downloads: int,
+    known_pmids: set[str],
+    all_pubmed_pmids: Sequence[str],
+    new_pmids: Sequence[str],
+    summaries: Dict[str, Dict[str, object]],
+) -> str:
+    generated_utc = generated_at.astimezone(dt.timezone.utc).isoformat().replace(
+        "+00:00", "Z"
+    )
+    lines: List[str] = []
+    lines.append("# Weekly Content Monitor Report")
+    lines.append("")
+    lines.append(f"- Generated: `{generated_utc}`")
+    lines.append("- Scope: `phdcocktail` downloads and PubMed delta check")
+    lines.append("")
+    lines.append("## Downloads")
+    lines.append("")
+    lines.append(f"- Package: `{CRAN_PACKAGE}`")
+    lines.append(f"- Date window: `{CRAN_START_DATE}` to `{generated_at.date().isoformat()}`")
+    lines.append(f"- Total downloads: **{downloads:,}**")
+    lines.append(
+        f"- Source: https://cranlogs.r-pkg.org/downloads/total/{CRAN_START_DATE}:{generated_at.date().isoformat()}/{CRAN_PACKAGE}"
+    )
+    lines.append("")
+    lines.append("## PubMed Monitor")
+    lines.append("")
+    lines.append(f"- Search term: `{PUBMED_SEARCH_TERM}`")
+    lines.append(f"- PMIDs found in PubMed: **{len(all_pubmed_pmids)}**")
+    lines.append(f"- PMIDs in baseline (`data/known_pmids.txt`): **{len(known_pmids)}**")
+    lines.append(f"- New PMIDs vs baseline: **{len(new_pmids)}**")
+    lines.append("")
+    lines.append("## New Publications")
+    lines.append("")
+
+    if not new_pmids:
+        lines.append("No new publications detected.")
+        lines.append("")
+        return "\n".join(lines)
+
+    for idx, pmid in enumerate(new_pmids, start=1):
+        summary = summaries.get(pmid, {})
+        title = clean_text(str(summary.get("title") or "Title unavailable"))
+        journal = clean_text(str(summary.get("journal") or "Journal unavailable"))
+        pub_date = clean_text(str(summary.get("pub_date") or "N/A"))
+        authors_obj = summary.get("authors", [])
+        authors = (
+            ", ".join(authors_obj)
+            if isinstance(authors_obj, list) and authors_obj
+            else "N/A"
+        )
+        pubmed_link = f"https://pubmed.ncbi.nlm.nih.gov/{pmid}/"
+
+        lines.append(f"### {idx}. {title}")
+        lines.append(f"- Journal: {journal}")
+        lines.append(f"- Publication date: {pub_date}")
+        lines.append(f"- PMID: {pmid}")
+        lines.append(f"- PubMed: {pubmed_link}")
+        lines.append(f"- Authors: {authors}")
+        lines.append("")
+
+    return "\n".join(lines)
 
 
 def main() -> int:
-    publications_added = update_publications()
-    downloads_changed = update_downloads()
+    now = dt.datetime.now(dt.timezone.utc)
+    today = now.date().isoformat()
 
-    print(f"New publications added: {publications_added}")
-    print(f"Software downloads updated: {'yes' if downloads_changed else 'no'}")
+    known_pmids = load_known_pmids(KNOWN_PMIDS_PATH)
+    all_pubmed_pmids = fetch_pubmed_pmids()
+    new_pmids = [pmid for pmid in all_pubmed_pmids if pmid not in known_pmids]
+    summaries = fetch_pubmed_summaries(new_pmids)
+    downloads = fetch_cran_download_total(CRAN_PACKAGE, CRAN_START_DATE, today)
+
+    report = build_markdown_report(
+        generated_at=now,
+        downloads=downloads,
+        known_pmids=known_pmids,
+        all_pubmed_pmids=all_pubmed_pmids,
+        new_pmids=new_pmids,
+        summaries=summaries,
+    )
+
+    REPORT_PATH.parent.mkdir(parents=True, exist_ok=True)
+    REPORT_PATH.write_text(report + "\n", encoding="utf-8")
+
+    print(f"Report written: {REPORT_PATH}")
+    print(f"Downloads: {downloads}")
+    print(f"New PMIDs: {len(new_pmids)}")
     return 0
 
 
