@@ -31,7 +31,7 @@ Clinical decision-support interface for healthcare providers in Belgium to estim
 
 Utility toolkit supporting day-to-day research productivity, reproducible analysis, and scientific workflow acceleration.
 
-Downloads: **4,557**
+Downloads: **4,657**
 
 `Research tooling` `Open source` `Productivity`
 :::
