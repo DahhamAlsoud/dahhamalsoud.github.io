@@ -8,6 +8,10 @@ format:
 ## As a first/senior author
 
 ::: {.pub-list}
+-   Baseline Serum Proteomics Predicts Biologic Therapy Response in Crohn's Disease.\
+    [*Unpublished*]{style="color:#8C1515"}
+-   Whole-blood Transcriptomics Reveal the Rationale for Advanced Combination Treatment in Ulcerative Colitis.\
+    [*Unpublished*]{style="color:#8C1515"}
 -   Breaking the therapeutic ceiling in drug development in ulcerative colitis.\
     [*The Lancet Gastroenterology and Hepatology*]{style="color:#2e2d29"} [*PMID: 34019798*](https://pubmed.ncbi.nlm.nih.gov/34019798/){style="color:#006CB8"}
 -   Assessment of PredictSURE IBD assay in a multinational cohort of patients with inflammatory bowel disease.\
