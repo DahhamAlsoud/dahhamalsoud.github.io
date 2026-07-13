@@ -168,8 +168,8 @@ div.quarto-about-trestles .about-entity img.about-image[style] {
 @media (max-width: 900px) {
   .profile-photo-card {
     float: none;
-    width: 100%;
-    margin: 0 0 1rem 0;
+    width: min(100%, 30rem);
+    margin: 0 auto 1rem;
   }
 }
 
