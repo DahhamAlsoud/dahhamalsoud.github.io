@@ -135,6 +135,39 @@ div.quarto-about-trestles .about-entity img.about-image[style] {
   }
 }
 
+/* On wider screens, let the longer biography continue below the profile card. */
+@media (min-width: 901px) {
+  div.quarto-about-trestles {
+    display: grid !important;
+    grid-template-columns: minmax(0, 52%) minmax(0, 48%);
+    column-gap: 1.3rem !important;
+    align-items: start;
+  }
+
+  div.quarto-about-trestles .about-entity {
+    grid-column: 1;
+    grid-row: 1;
+    width: auto !important;
+    max-width: none !important;
+    padding-right: 12px !important;
+  }
+
+  div.quarto-about-trestles .about-contents,
+  div.quarto-about-trestles .about-contents > main.content {
+    display: contents;
+  }
+
+  div.quarto-about-trestles .bio-intro {
+    grid-column: 2;
+    grid-row: 1;
+    min-width: 0;
+  }
+
+  div.quarto-about-trestles .content > p {
+    grid-column: 1 / -1;
+  }
+}
+
 .hero-wrap {
   background: linear-gradient(110deg, #ffffff 0%, #f9f3f0 100%);
   border: 1px solid #eadfdf;
