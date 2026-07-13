@@ -21,7 +21,7 @@ website:
         href: https://dahhamalsoud.github.io/ibd-litmonitor/
       - href: software.qmd
   page-footer:
-    left: "Dahham Alsoud | Stanford Medicine"
+    left: "Dahham Alsoud | Stanford University"
     right: "[GitHub](https://github.com/dahhamalsoud) | [Google Scholar](https://scholar.google.com/citations?user=L_Vs-00AAAAJ&hl=en) | [IBD LitMonitor](https://dahhamalsoud.github.io/ibd-litmonitor/)"
 
 format:
