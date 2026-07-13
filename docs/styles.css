@@ -79,6 +79,10 @@ a:hover {
   color: var(--brand-hover) !important;
 }
 
+div.quarto-about-trestles .about-entity #title-block-header {
+  display: none;
+}
+
 /* Give the photo column more real estate on Home */
 @media (min-width: 992px) {
   div.quarto-about-trestles {
@@ -135,36 +139,37 @@ div.quarto-about-trestles .about-entity img.about-image[style] {
   }
 }
 
-/* On wider screens, let the longer biography continue below the profile card. */
-@media (min-width: 901px) {
-  div.quarto-about-trestles {
-    display: grid !important;
-    grid-template-columns: minmax(0, 52%) minmax(0, 48%);
-    column-gap: 1.3rem !important;
-    align-items: start;
-  }
+/* Home-page photo: text wraps beside it, then uses the full width below it. */
+.profile-photo-card {
+  float: left;
+  width: min(46%, 30rem);
+  margin: 0 2rem 1rem 0;
+  padding: 12px;
+  border: 1px solid #e7dfdf;
+  border-top: 4px solid var(--brand-primary);
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 8px 24px rgba(46, 45, 41, 0.08);
+}
 
-  div.quarto-about-trestles .about-entity {
-    grid-column: 1;
-    grid-row: 1;
-    width: auto !important;
-    max-width: none !important;
-    padding-right: 12px !important;
-  }
+.profile-photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: center center;
+  border-radius: 16px;
+}
 
-  div.quarto-about-trestles .about-contents,
-  div.quarto-about-trestles .about-contents > main.content {
-    display: contents;
-  }
+#title-block-header {
+  display: none;
+}
 
-  div.quarto-about-trestles .bio-intro {
-    grid-column: 2;
-    grid-row: 1;
-    min-width: 0;
-  }
-
-  div.quarto-about-trestles .content > p {
-    grid-column: 1 / -1;
+@media (max-width: 900px) {
+  .profile-photo-card {
+    float: none;
+    width: 100%;
+    margin: 0 0 1rem 0;
   }
 }
 
@@ -347,6 +352,24 @@ div.quarto-about-trestles .about-entity img.about-image[style] {
 .nav-footer {
   background: #f4f1ef;
   border-top: 1px solid #ddd4cf;
+}
+
+.footer-social {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.9rem;
+  height: 1.9rem;
+  margin-right: 0.25rem;
+  color: var(--brand-primary);
+  text-decoration: none;
+  border: 1px solid currentColor;
+  border-radius: 6px;
+}
+
+.footer-social:hover {
+  color: #ffffff;
+  background: var(--brand-primary);
 }
 
 .callout-note {
