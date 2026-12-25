@@ -35,6 +35,16 @@ h3 {
   max-width: 100%;
 }
 
+/* Give the research text more room beside Quarto's project navigation. */
+@media (min-width: 992px) and (max-width: 1280px) {
+  #quarto-content.page-layout-article {
+    grid-template-columns:
+      [screen-start] 1.5rem [page-start body-content-start] minmax(0, 1fr)
+      [body-content-end] 2rem [body-end] clamp(14rem, 23vw, 17rem)
+      [page-end] 1.5rem [screen-end];
+  }
+}
+
 h2 {
   margin-top: 1.8rem;
 }
@@ -323,7 +333,8 @@ main.content section[id] {
 
 .pub-list ul {
   margin-top: 0.35rem;
-  padding-left: 1.15rem;
+  padding-left: 0;
+  list-style: none;
 }
 
 .pub-list li {
@@ -332,7 +343,6 @@ main.content section[id] {
   border-radius: 10px;
   padding: 0.62rem 0.72rem;
   margin-bottom: 0.64rem;
-  list-style-position: outside;
 }
 
 .software-grid {
