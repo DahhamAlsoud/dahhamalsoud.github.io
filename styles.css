@@ -30,6 +30,11 @@ h3 {
   letter-spacing: 0.01em;
 }
 
+.research-focus {
+  display: inline-block;
+  max-width: 100%;
+}
+
 h2 {
   margin-top: 1.8rem;
 }
